@@ -15,7 +15,8 @@
   },
   "eslint.validate": ["javascript", "typescript"],
   "terminal.integrated.defaultProfile.linux": "bash"
-}MIT License
+}
+MIT License
 
 Copyright 2025 GitHub
 
